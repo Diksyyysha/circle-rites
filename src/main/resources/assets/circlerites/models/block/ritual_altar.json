@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "circlerites:block/ritual_altar_top",
+    "side": "circlerites:block/ritual_altar_side",
+    "bottom": "circlerites:block/ritual_altar_side"
+  }
+}
